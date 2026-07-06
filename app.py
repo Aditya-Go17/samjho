@@ -86,11 +86,14 @@ except Exception:
     HAVE_OPENAI = False
 
 try:
-    from audio_recorder_streamlit import audio_recorder
+    try:
+        from audio_recorder_streamlit import audio_recorder
+    except:
+        from streamlit_audio_recorder import audio_recorder
     HAVE_MIC = True
-except Exception:
+except Exception as e:
     HAVE_MIC = False
-
+    
 try:
     import speech_recognition as sr
     HAVE_SR = True
