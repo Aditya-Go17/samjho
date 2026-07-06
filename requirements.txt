@@ -11,4 +11,4 @@ fpdf2
 pandas
 openai
 SpeechRecognition
-streamlit-audio-recorder
+git+https://github.com/Joooohan/audio-recorder-streamlit.git
