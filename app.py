@@ -86,12 +86,9 @@ except Exception:
     HAVE_OPENAI = False
 
 try:
-    try:
-        from audio_recorder_streamlit import audio_recorder
-    except:
-        from streamlit_audio_recorder import audio_recorder
+    from streamlit_webrtc import webrtc_streamer, WebRtcMode
     HAVE_MIC = True
-except Exception as e:
+except Exception:
     HAVE_MIC = False
     
 try:
