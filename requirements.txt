@@ -10,5 +10,6 @@ gTTS
 fpdf2
 pandas
 openai
+streamlit-webrtc
 SpeechRecognition
-git+https://github.com/Joooohan/audio-recorder-streamlit.git
+pydub
